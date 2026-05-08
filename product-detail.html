@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container": "#eeeeee",
+            "primary": "#000000",
+            "tertiary-fixed-dim": "#cac6c4",
+            "on-background": "#1a1c1c",
+            "on-primary-fixed-variant": "#474746",
+            "outline": "#747878",
+            "on-secondary": "#ffffff",
+            "secondary": "#5d5f5f",
+            "surface-tint": "#5f5e5e",
+            "secondary-fixed-dim": "#c6c6c7",
+            "on-primary-container": "#858383",
+            "secondary-fixed": "#e2e2e2",
+            "primary-fixed": "#e5e2e1",
+            "on-tertiary-fixed-variant": "#484645",
+            "on-tertiary-fixed": "#1c1b1a",
+            "background": "#f9f9f9",
+            "surface-bright": "#f9f9f9",
+            "on-secondary-fixed-variant": "#454747",
+            "on-surface": "#1a1c1c",
+            "on-primary": "#ffffff",
+            "on-error-container": "#93000a",
+            "surface-dim": "#dadada",
+            "surface": "#f9f9f9",
+            "surface-variant": "#e2e2e2",
+            "secondary-container": "#dfe0e0",
+            "surface-container-high": "#e8e8e8",
+            "tertiary": "#000000",
+            "surface-container-highest": "#e2e2e2",
+            "inverse-surface": "#2f3131",
+            "on-surface-variant": "#444748",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#f1f1f1",
+            "inverse-primary": "#c8c6c5",
+            "surface-container-low": "#f4f3f3",
+            "primary-container": "#1c1b1b",
+            "on-error": "#ffffff",
+            "outline-variant": "#c4c7c7",
+            "tertiary-container": "#1c1b1a",
+            "on-primary-fixed": "#1c1b1b",
+            "primary-fixed-dim": "#c8c6c5",
+            "on-tertiary": "#ffffff",
+            "on-secondary-container": "#616363",
+            "on-tertiary-container": "#868382",
+            "error": "#ba1a1a",
+            "tertiary-fixed": "#e6e2df",
+            "on-secondary-fixed": "#1a1c1c"
+          },
+          "borderRadius": {
+            "DEFAULT": "0px",
+            "lg": "0px",
+            "xl": "0px",
+            "full": "9999px"
+          },
+          "spacing": {
+            "xl": "48px",
+            "md": "16px",
+            "container-max": "1440px",
+            "gutter": "24px",
+            "sm": "8px",
+            "lg": "24px",
+            "xxl": "80px",
+            "xs": "4px",
+            "unit": "4px"
+          },
+          "fontFamily": {
+            "display-md": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-md": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"]
+          },
+          "fontSize": {
+            "display-md": ["36px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+            "headline-lg": ["28px", {"lineHeight": "1.4", "fontWeight": "500"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-lg": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+            "headline-md": ["22px", {"lineHeight": "1.4", "fontWeight": "500"}],
+            "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+            "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+            "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      font-size: 20px;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    body {
+      background-color: #f9f9f9;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-lg h-16 bg-surface border-b border-outline-variant">
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a href="index.html" class="font-display-md text-display-md tracking-widest text-primary uppercase">純粹時尚</a>
+<button class="hover:opacity-70 transition-opacity duration-300">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</header>
+<main class="pt-16 pb-xxl max-w-container-max mx-auto px-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl mt-xl">
+<!-- Hero Section: Gallery -->
+<section class="lg:col-span-7 flex flex-col gap-lg">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="極簡羊毛西裝外套" class="w-full h-full object-cover" data-alt="A premium black minimalist wool suit jacket captured in a high-fashion editorial style. The jacket is perfectly tailored with clean lines and a structured silhouette, presented against a stark, high-key white studio background. The lighting is soft and cinematic, highlighting the rich texture of the fine merino wool and the sharp craftsmanship of the lapels. The mood is sophisticated, exclusive, and quiet luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbGrdyBG38BCT2ra9cxeL4K9Q3EaMEIj20JDAEvEdPNmC0zPVlpKqiWPvsoeAkNyySqhzgwiFtK9onVyvR-qOE8o28ReyJ3pH6Wt2StILu_UZPktujUyay-OlujuzT35ZoUuw9y6pVdcO52Dtmw5PsPmgrCb8_EcZ_KLeGxvVdNsPneqRQNwMZsZc2J4znGmcwCEkeR-NjIeqqyvVYO1o_qLHenoT8Wx9UyDKjNhFC0rGR8AWPqlOejRtEwgayh0-VEMqFi0cgE3qH"/>
+</div>
+<div class="grid grid-cols-3 gap-lg">
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img alt="細節1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A extreme close-up macro shot of a black merino wool suit lapel, showcasing the intricate and high-quality weave of the fabric. The lighting is directional, creating deep shadows and bright highlights that emphasize the textile's luxury feel. The overall aesthetic is minimalist and focused on material excellence in a light-mode editorial environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2n_G8YTvr4lCjeipx_1DNOoQFo_o_sEQU2Jam2FhuDEowLcDqu3VBlosre7UkMjJU_OQiNbbprlyZnfjm_S68qoO6asnWOs-0kWJchYZUYQ0mjUtq-jRjeLU0AFalJvHIsw2aI1iNqbxg1ybbZPGIPst5FMmgb6tBDDLDIAW0e0UIw7oQA6PNjbeLAf3njEedTO8aoQffsOJUUFZLR1oZNjeoSSIRdTubdByXVSV3QIcvJVRvHbC0QtpMbi64-SxBidAyPnYQjBHf"/>
+</div>
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img alt="細節2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A detailed shot of the cuff of a high-end suit jacket featuring premium polished black buttons. The buttons are perfectly aligned, reflecting soft studio light. The background is the same high-quality black wool, creating a subtle tone-on-tone effect. The image is clean, sharp, and exudes a sense of expert tailoring and craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyPc5GFLfS2YWgz_XaMRLrNtZCLE2QyyHsB3PLSKNyLvezh_wyLWsL52synHbvnQLaLA1zJNpvqX7tPV_xBPR-Z6EY39Dsoxdzcyq-n84-_3QPWH-nNaadcZ_gQHSuBDuDWrndok_2OGaxs4bLoTJakRvOyXZHO8wXzWWoN3GD4HhwBNT1h4Zwnr6hGIj8sEDpjIkMdVgbGEm__D5b97PBq_5Jo5db935pwZbVyksb71mdNuO8rMblu1UfvMpsQp_Rx8R1F74LA5vS"/>
+</div>
+<div class="aspect-square bg-surface-container overflow-hidden group cursor-pointer border border-transparent hover:border-primary transition-all">
+<img alt="細節3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An interior shot of a luxury suit jacket showing the silky, premium lining material. The lining is a deep charcoal grey with a subtle sheen, contrasting elegantly with the outer black wool. The stitching is impeccable and precise, captured in a bright minimalist setting that highlights the internal quality often unseen but essential to luxury fashion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7GpakzOtIuM6MlpeSYZta5SB6NK0suUFqTCJGyZLbgOkmy3ESnOTFscD5aRmqUfx01a7kJBHQwdPR_Ltlx71utHoiMHfPzFHgr-tWuRsGwVRx5Mh7egXLXya2D8F34KO7LCUPlUmCfOluK1iQwd98Ar0gLsqgtaSMX6ENQlJSeaJZ1ZD2buRih--k8gGI3NFBp4zcxwwEmEX9Ttmxaic-42t5k7aKc-u-7rogWdQYXRmtlaSBkN5bAMzEd09d1xnd4OEN5ZgS52IB"/>
+</div>
+</div>
+</section>
+<!-- Product Info Section -->
+<section class="lg:col-span-5 flex flex-col gap-xl">
+<div class="flex flex-col gap-sm">
+<h1 class="font-headline-lg text-headline-lg text-primary">極簡羊毛西裝外套</h1>
+<p class="font-display-md text-headline-md text-secondary">NT$ 12,800</p>
+</div>
+<div class="flex flex-col gap-md">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+            採用頂級美利諾羊毛打造，精緻剪裁完美修飾身形，是現代都市女性的必備單品。
+          </p>
+</div>
+<!-- Options -->
+<div class="flex flex-col gap-lg pt-md border-t border-outline-variant">
+<!-- Color Selection -->
+<div class="flex flex-col gap-sm">
+<span class="font-label-lg text-label-lg uppercase tracking-widest text-primary">顏色</span>
+<div class="flex gap-md mt-sm">
+<button class="w-8 h-8 rounded-full bg-black border-2 border-primary ring-2 ring-offset-2 ring-primary transition-all"></button>
+<button class="w-8 h-8 rounded-full bg-[#F5F5DC] border-2 border-transparent hover:border-outline transition-all"></button>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim">經典黑</span>
+</div>
+<!-- Size Selection -->
+<div class="flex flex-col gap-sm">
+<span class="font-label-lg text-label-lg uppercase tracking-widest text-primary">尺寸</span>
+<div class="flex gap-sm mt-sm">
+<button class="w-12 h-12 border border-primary bg-primary text-on-primary font-label-lg flex items-center justify-center">S</button>
+<button class="w-12 h-12 border border-outline-variant hover:border-primary text-primary font-label-lg flex items-center justify-center transition-colors">M</button>
+<button class="w-12 h-12 border border-outline-variant hover:border-primary text-primary font-label-lg flex items-center justify-center transition-colors">L</button>
+<button class="w-12 h-12 border border-outline-variant hover:border-primary text-primary font-label-lg flex items-center justify-center transition-colors">XL</button>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-md pt-md">
+<button class="w-full py-4 border border-primary text-primary font-label-lg uppercase tracking-[0.2em] hover:bg-primary hover:text-on-primary transition-all duration-300">
+            加入購物車
+          </button>
+<button class="w-full py-4 bg-primary text-on-primary font-label-lg uppercase tracking-[0.2em] hover:opacity-90 transition-all duration-300">
+            立即購買
+          </button>
+</div>
+<!-- Accordions -->
+<div class="flex flex-col border-t border-outline-variant mt-lg">
+<div class="border-b border-outline-variant py-md group cursor-pointer">
+<div class="flex justify-between items-center">
+<span class="font-label-lg text-label-lg text-primary uppercase">商品詳情</span>
+<span class="material-symbols-outlined">add</span>
+</div>
+</div>
+<div class="border-b border-outline-variant py-md group cursor-pointer">
+<div class="flex justify-between items-center">
+<span class="font-label-lg text-label-lg text-primary uppercase">保養指南</span>
+<span class="material-symbols-outlined">add</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Recommendations Section -->
+<section class="mt-xxl border-t border-outline-variant pt-xxl">
+<h2 class="font-display-md text-headline-lg text-primary mb-xl text-center">猜你喜歡</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<a href="product-detail.html" class="flex flex-col gap-md group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="絲滑長裙" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist full-length silk slip dress in a sophisticated champagne hue, hanging elegantly in a bright, white-walled boutique. The lighting is soft and airy, creating a high-end editorial feel. The silk fabric catches the light with a gentle sheen, emphasizing its premium quality and fluid drape. The overall mood is serene, feminine, and quietly luxurious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjfsbKy7C7k67Ly1p1UbTeG1AP5SuhPZyn1MeaBr5poMNwDL_8DmslIyZepb-ixeyKELaPw1-7nbzMfh3R5IU5ADI2AGMVlNWr9Bc-elpvj9Yxf-G-Ig3sjA6ynvAXtPAge5Alhzx4zssprOsbEPA37EjZRv0y3v3t-022S78trkzAl54x5v_1-oNka4r79Dv4i3kMRzqbzQ4MtkJWSSUG6e48BtIQW42Se8tOVzc9YhKhlMekIK6qXk2s7nC1aHuEgPwt3Bx3DQ-o"/>
+</div>
+<div class="flex flex-col items-start">
+<h3 class="font-body-md text-primary">絲滑極簡長裙</h3>
+<p class="font-label-lg text-secondary">NT$ 8,200</p>
+</div>
+</a>
+<!-- Card 2 -->
+<div class="flex flex-col gap-md group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="羊毛西裝褲" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A pair of impeccably tailored black wool trousers displayed against a neutral grey minimalist background. The focus is on the clean silhouette, sharp creases, and architectural precision of the design. The lighting is crisp and modern, highlighting the professional and sophisticated aesthetic of the garment. Part of a luxury fashion collection for discerning clients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgpVTkwICQ-1cnH9-81F6afTmicNKT3AhOcV0d37xX4wpU0ovKJJfJCQ4CJ-JnMJI5oj4qjpWRHkVbr6JC3Eu3hwZhhJzab4ioULu7YH-cMUsMu7jbTPq9UCTSAHeW3UDsHoeXiGcfmq1OaZyyCTaavh7pkdJXOUUF7DuDeF2188nqGB5i4Ak8kNxsC-opdRRaTtT2qJn8luE1-rc87s219P7wg1DIOGE3G_ZzybdWdjWfiOHhVYZmu-n__LgF8niJu1pIa_k0aMMj"/>
+</div>
+<div class="flex flex-col items-start">
+<h3 class="font-body-md text-primary">合身高腰西裝褲</h3>
+<p class="font-label-lg text-secondary">NT$ 6,500</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col gap-md group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="羊絨毛衣" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A soft, high-neck cashmere sweater in ivory, styled in a minimalist and clean aesthetic. The image captures the incredible softness and tactile richness of the knitwear. Set in a bright, modern light-mode studio environment, the lighting emphasizes the delicate texture and the timeless elegance of the piece. The overall feeling is one of comfort, warmth, and high-end sophistication." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR3iJ8hSWYcbyhqfyC_RHTkPpnEFlxfirp9nhwCGQfRqy72ji9Qgj9zhKVjnalGs1-clwlW_pfcpjaYLA3XW5uGGOVzTRSTwkBaLK8xyAgxlHDpojm_jacrhBGdeoQ3eYE9CuaaDxVKUVXwyL3F0eERHeMErEMDsDm99-AV6qGkanXFGu87jCbg-NtqP3Ii17R6wYuC4WwiXr7kOhG1mXi7Ram0AoMLWnX38uB6CjgZ-1hUM7RCmnMs23muzP3g3BB-dNitsIKc1zx"/>
+</div>
+<div class="flex flex-col items-start">
+<h3 class="font-body-md text-primary">純淨羊絨高領毛衣</h3>
+<p class="font-label-lg text-secondary">NT$ 5,800</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-lg py-xxl flex flex-col items-start gap-lg bg-surface-container-lowest border-t border-outline-variant">
+<div class="font-display-lg text-display-lg text-primary tracking-widest">純粹時尚</div>
+<div class="flex flex-wrap gap-xl">
+<a class="font-label-lg text-label-lg text-secondary-fixed-dim hover:text-primary underline transition-all duration-300" href="#">品牌故事</a>
+<a class="font-label-lg text-label-lg text-secondary-fixed-dim hover:text-primary underline transition-all duration-300" href="#">配送政策</a>
+<a class="font-label-lg text-label-lg text-secondary-fixed-dim hover:text-primary underline transition-all duration-300" href="#">退換貨服務</a>
+<a class="font-label-lg text-label-lg text-secondary-fixed-dim hover:text-primary underline transition-all duration-300" href="#">隱私條款</a>
+<a class="font-label-lg text-label-lg text-secondary-fixed-dim hover:text-primary underline transition-all duration-300" href="#">聯絡我們</a>
+</div>
+<p class="font-body-sm text-body-sm text-secondary-fixed-dim mt-md">© 2024 純粹時尚 PURE FASHION. 版權所有。</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-md bg-surface/90 backdrop-blur-md border-t border-outline-variant">
+<a class="text-on-surface-variant/60 flex flex-col items-center gap-xs" href="index.html">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="text-on-surface-variant/60 flex flex-col items-center gap-xs" href="#">
+<span class="material-symbols-outlined">search</span>
+</a>
+<a class="text-on-surface-variant/60 flex flex-col items-center gap-xs" href="#">
+<span class="material-symbols-outlined">favorite</span>
+</a>
+<a class="text-primary scale-110 flex flex-col items-center gap-xs" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</nav>
+</body></html>
